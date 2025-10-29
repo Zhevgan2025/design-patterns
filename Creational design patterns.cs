@@ -219,7 +219,7 @@ class Program
             Console.WriteLine("2 - Show all cars");
             Console.WriteLine("3 - Delete object");
             Console.WriteLine("0 - Exit");
-            Console.Write("Ваш вибір: ");
+            Console.Write("Your choice: ");
             string input = Console.ReadLine();
 
             switch (input)
